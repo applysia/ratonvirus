@@ -1,3 +1,11 @@
+# v0.5.1
+
+Support for Rails 8
+
+Changed:
+
+- The minimum Ruby version is now set to 3.2 as it is a requirement of Rails 8
+
 # v0.5.0
 
 Changed:
